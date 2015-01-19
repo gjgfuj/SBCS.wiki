@@ -8,7 +8,7 @@ A module is a lua file which returns a table with a minimum of the four componen
 
 `module.activate()` Called when the user clicks on your module. Setup another GUI here.
 
-The SBCS system will also add to your module with the following components:
+The SBCS system will also add to your module the following components:
 
 `module.modules:table` a table with every module registered to the SBCS system.
 
